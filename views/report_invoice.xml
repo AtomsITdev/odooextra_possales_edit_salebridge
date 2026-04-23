@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_invoice_document_inherit_delivery_date"
+        inherit_id="account.report_invoice_document">
+        <xpath expr="//div[@name='delivery_date']" position="replace">
+            <t t-set="commitment_dates"
+                t-value="o.invoice_line_ids.sale_line_ids.order_id.filtered('commitment_date').mapped('commitment_date')" />
+            <div class="col" t-if="o.delivery_date or any(commitment_dates)" name="delivery_date">
+                <strong>Delivery Date</strong>
+                <div t-if="any(commitment_dates)">
+                    <span t-out="max(commitment_dates)" t-options='{"widget": "datetime"}' />
+                </div>
+                <div t-else="">
+                    <span t-field="o.delivery_date" />
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

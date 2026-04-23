@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_saleorder_document_inherit_delivery_date"
+        inherit_id="sale.report_saleorder_document">
+        <xpath expr="//div[@id='informations']/div[@name='informations_date']" position="after">
+            <div t-if="doc.commitment_date" class="col" name="commitment_date">
+                <strong>Delivery Date</strong>
+                <div t-field="doc.commitment_date" t-options='{"widget": "datetime"}' />
+            </div>
+        </xpath>
+    </template>
+</odoo>

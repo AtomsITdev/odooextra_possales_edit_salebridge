@@ -1,0 +1,181 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* wt_create_so_from_pos
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-29 16:46+0000\n"
+"PO-Revision-Date: 2026-01-29 16:46+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Language: fr\n"
+"Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
+
+#. module: wt_create_so_from_pos
+#: model_terms:ir.ui.view,arch_db:wt_create_so_from_pos.report_invoice_document_inherit_delivery_date
+#: model_terms:ir.ui.view,arch_db:wt_create_so_from_pos.report_saleorder_document_inherit_delivery_date
+msgid "<strong>Delivery Date</strong>"
+msgstr "<strong>Date de livraison</strong>"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/delivery_date_popup/delivery_date_popup.xml:0
+msgid "Delivery Date"
+msgstr "Date de livraison"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/delivery_date_popup/delivery_date_popup.xml:0
+msgid "Order Creation"
+msgstr "Création de commande"
+
+#. module: wt_create_so_from_pos
+#: model_terms:ir.ui.view,arch_db:wt_create_so_from_pos.res_config_settings_view_form
+msgid "Allow to Create, Confirm and Cancel sale order from pos"
+msgstr "Permettre de créer, confirmer et annuler des commandes client depuis le POS"
+
+#. module: wt_create_so_from_pos
+#: model:ir.model.fields,help:wt_create_so_from_pos.field_pos_config__create_so
+#: model:ir.model.fields,help:wt_create_so_from_pos.field_res_config_settings__pos_create_so
+msgid "Allow to create Sales Order in POS"
+msgstr "Permettre de créer des commandes client dans le POS"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/overrides/models/pos_store.js:0
+msgid "Are you sure you want to Cancel %s Order!!!!"
+msgstr "Êtes-vous sûr de vouloir annuler la commande %s !!!!"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/overrides/models/pos_store.js:0
+msgid "Cancel Order"
+msgstr "Annuler la commande"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Close"
+msgstr "Fermer"
+
+#. module: wt_create_so_from_pos
+#: model:ir.model,name:wt_create_so_from_pos.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/delivery_date_popup/delivery_date_popup.xml:0
+msgid "Confirm Delivery"
+msgstr "Confirmer la livraison"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+#: code:addons/wt_create_so_from_pos/static/src/overrides/models/pos_store.js:0
+msgid "Confirm Order"
+msgstr "Confirmer la commande"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.xml:0
+msgid "Create Sale Order"
+msgstr "Créer une commande client"
+
+#. module: wt_create_so_from_pos
+#: model:ir.model.fields,field_description:wt_create_so_from_pos.field_pos_config__create_so
+#: model:ir.model.fields,field_description:wt_create_so_from_pos.field_res_config_settings__pos_create_so
+msgid "Create Sales Order"
+msgstr "Créer des commandes client"
+
+#. module: wt_create_so_from_pos
+#: model:ir.model.fields,field_description:wt_create_so_from_pos.field_sale_order__is_pos_created
+msgid "Create from POS"
+msgstr "Créé depuis le POS"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/overrides/models/pos_store.js:0
+msgid "Discard"
+msgstr "Annuler"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Missing Customer"
+msgstr "Client manquant"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Missing Products"
+msgstr "Produits manquants"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/overrides/models/pos_store.js:0
+msgid "More Options"
+msgstr "Plus d'options"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Ok"
+msgstr "Ok"
+
+#. module: wt_create_so_from_pos
+#: model:ir.model,name:wt_create_so_from_pos.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "Configuration du point de vente"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/overrides/models/pos_store.js:0
+msgid "Sale Confirmation"
+msgstr "Confirmation de vente"
+
+#. module: wt_create_so_from_pos
+#: model:ir.model,name:wt_create_so_from_pos.model_sale_order
+msgid "Sales Order"
+msgstr "Commande client"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Sales Order %s Created Successfully!!!!"
+msgstr "Commande client %s créée avec succès !!!!"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Select Customer."
+msgstr "Sélectionnez un client."
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Select Delivery Date"
+msgstr "Sélectionnez la date de livraison"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "Successfully!"
+msgstr "Réussi !"
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/app/control_buttons/control_buttons.js:0
+msgid "There are no Product for SaleOrder."
+msgstr "Il n'y a pas de produit pour la commande client."
+
+#. module: wt_create_so_from_pos
+#. odoo-javascript
+#: code:addons/wt_create_so_from_pos/static/src/overrides/models/pos_store.js:0
+msgid "What do you want to do?"
+msgstr "Que voulez-vous faire ?"

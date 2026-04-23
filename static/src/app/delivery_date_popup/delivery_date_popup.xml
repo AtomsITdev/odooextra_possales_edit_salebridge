@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="odooextra_possales_edit_salebridge.DeliveryDatePopup">
+        <Dialog title="props.title || _t('Delivery Date')">
+            <div class="wt-create-so-from-pos px-1">
+                <div class="summary-cards-row row g-2 mb-3">
+                    <div class="col-6">
+                        <div class="summary-card text-center">
+                            <div class="card-label" t-esc="_t('Order Creation')"/>
+                            <div class="card-value"><t t-esc="currentDate"/></div>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="summary-card text-center highlight">
+                            <div class="card-label" t-esc="_t('Delivery Date')"/>
+                            <div class="card-value"><t t-esc="selectedDeliveryDate"/></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="datetime-picker-compact">
+                    <DateTimePicker 
+                        value="state.commitmentDate"
+                        type="'datetime'"
+                        onSelect="(date) => this.onDateSelect(date)"
+                    />
+                </div>
+            </div>
+            
+            <t t-set-slot="footer">
+                <button class="btn btn-primary btn-confirm shadow-sm" t-on-click="confirm">Confirm Delivery</button>
+                <button class="btn btn-secondary btn-discard" t-on-click="cancel">Discard</button>
+            </t>
+        </Dialog>
+    </t>
+</templates>
